@@ -25,4 +25,4 @@ repository="https://github.com/SyedAbdulBasit7/IDCard_Library.git"
 # See more keys and their definitions at https://doc.rust-lang.org/cargo/reference/manifest.html
 
 [dependencies]
-rand = "0.7.0"
+rand = "0.8.6"
